@@ -13,3 +13,4 @@ import mpl_toolkits.axisartist
 
 LR=0.005
 BATCH_SIZE=64
+EPOCH=10
