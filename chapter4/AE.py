@@ -3,3 +3,4 @@ import torchvision
 import torchvision.datasets as dsets
 import torch.nn as nn
 import numpy as np
+import matplotlib.pyplot as plt
