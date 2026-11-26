@@ -12,3 +12,4 @@ import mpl_toolkits.axes_grid1
 import mpl_toolkits.axisartist
 
 LR=0.005
+BATCH_SIZE=64
