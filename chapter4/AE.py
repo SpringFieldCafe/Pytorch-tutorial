@@ -9,3 +9,4 @@ from mpl_toolkits.mplot3d import Axes3D
 from matplotlib import cm
 import matplotlib.figure
 import mpl_toolkits.axes_grid1
+import mpl_toolkits.axisartist
