@@ -17,3 +17,4 @@ EPOCH=10
 DOWNLOAD_MNIST=False
 N_TEST_IMG=5
 
+save_dir=Path(__file__).resolve().parent/'MNIST'
