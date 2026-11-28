@@ -53,3 +53,4 @@ class AutoEncoder(nn.Module):
             return encoded,decoded
 
 if __name__=='__main__':
+    train_data=dsets.MNIST(train=True,root=save_dir,transform=torchvision.transforms.ToTensor(),download=DOWNLOAD_MNIST,)
