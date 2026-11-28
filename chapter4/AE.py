@@ -61,3 +61,4 @@ if __name__=='__main__':
     # test_loader=torch.utils.data.DataLoader(test_data=test_data,shuffle=False,num_workers=2,)
 
     autoencoder=AutoEncoder()
+    print(autoencoder)
