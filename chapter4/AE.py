@@ -111,3 +111,4 @@ if __name__=='__main__':
     values=train_data.targets[:200].numpy()
     for x,y,z,s in zip(X,Y,Z,values):
         c=cm.rainbow(int(255*s/9));ax.text(x,y,z,s,backgroundcolor=c)
+    ax.set_xlim(X.min(),X.max());ax.set_ylim(Y.min(),Y.max());ax.set_zlim(Z.min(),Z.max())
