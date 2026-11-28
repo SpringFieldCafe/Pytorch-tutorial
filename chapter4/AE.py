@@ -92,3 +92,4 @@ if __name__=='__main__':
             if step % 100==0:
                 print("Epoch",epoch,"  |  train loss: %.4f",loss.item())
 
+                _,decoded_data=autoencoder(view_data)
