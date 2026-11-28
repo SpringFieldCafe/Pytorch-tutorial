@@ -22,3 +22,4 @@ save_dir=Path(__file__).resolve().parent/'MNIST'
 class AutoEncoder(nn.Module):
         def __init__(self):
             super(AutoEncoder,self).__init__()
+            self.encoder=nn.Sequential(
