@@ -82,3 +82,4 @@ if __name__=='__main__':
             label=y
 
             encoded,decoded=autoencoder(x)
+            loss=loss_func(decoded,label)
