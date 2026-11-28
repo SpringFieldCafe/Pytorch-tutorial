@@ -84,3 +84,4 @@ if __name__=='__main__':
             encoded,decoded=autoencoder(x)
             loss=loss_func(decoded,label)
             optimizer.zero_grad()
+            loss.backward()
