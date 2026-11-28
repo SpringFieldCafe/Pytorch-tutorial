@@ -106,3 +106,4 @@ if __name__=='__main__':
     encoded_data,_=autoencoder(view_data)
 
     
+    fig=plt.figure(2);ax=Axes3D(fig);ax=fig.add_axes(ax)
