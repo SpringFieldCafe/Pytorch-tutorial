@@ -85,3 +85,4 @@ if __name__=='__main__':
             loss=loss_func(decoded,label)
             optimizer.zero_grad()
             loss.backward()
+            optimizer.step()
