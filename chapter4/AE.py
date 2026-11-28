@@ -77,3 +77,4 @@ if __name__=='__main__':
     for epoch in range(EPOCH):
         for step,(x,_) in enumerate(train_loader):
             x=x.view(-1,28*28)
+            y=x.view(-1,28*28)
