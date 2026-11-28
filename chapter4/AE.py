@@ -67,3 +67,4 @@ if __name__=='__main__':
     loss_func=nn.MSELoss()
 
     f,a=plt.subplots(2,N_TEST_IMG,figsize=(5,2))
+    plt.ion()
