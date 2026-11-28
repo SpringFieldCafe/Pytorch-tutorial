@@ -52,3 +52,4 @@ class AutoEncoder(nn.Module):
             decoded=self.decoder(encoded)
             return encoded,decoded
 
+if __name__=='__main__':
