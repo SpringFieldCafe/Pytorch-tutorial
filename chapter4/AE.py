@@ -103,3 +103,4 @@ if __name__=='__main__':
     plt.show()
 
     view_data=train_data.data[:200].view(-1,28*28).type(torch.FloatTensor)/255.
+    encoded_data,_=autoencoder(view_data)
