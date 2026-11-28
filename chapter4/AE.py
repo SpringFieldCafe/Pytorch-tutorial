@@ -70,3 +70,4 @@ if __name__=='__main__':
     plt.ion()
 
 
+    view_data=train_data.data[:N_TEST_IMG].view(-1,28*28).type(torch.FloatTensor)/255.
