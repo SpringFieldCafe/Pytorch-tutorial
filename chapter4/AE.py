@@ -24,3 +24,4 @@ class AutoEncoder(nn.Module):
             super(AutoEncoder,self).__init__()
             self.encoder=nn.Sequential(
                 nn.Linear(28*28,128),
+                nn.Tanh(),
