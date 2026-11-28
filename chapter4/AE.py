@@ -59,3 +59,4 @@ if __name__=='__main__':
     #无监督 unsuperior
     # test_data=dsets.MNIST(root=save_dir,train=False,transform=torchvision.transforms.ToTensor(),download=DOWNLOAD_MNIST,)
     # test_loader=torch.utils.data.DataLoader(test_data=test_data,shuffle=False,num_workers=2,)
+
