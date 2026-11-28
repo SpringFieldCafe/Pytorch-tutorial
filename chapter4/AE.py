@@ -42,3 +42,4 @@ class AutoEncoder(nn.Module):
                 nn.Linear(32,64),
                 nn.Tanh(),
                 nn.Linear(64,128),
+                nn.Tanh(),
