@@ -95,3 +95,4 @@ if __name__=='__main__':
                 _,decoded_data=autoencoder(view_data)
                 for i in range(N_TEST_IMG):
                     a[1][i].clear()
+                    a[1][i].imshow(np.reshape(decoded_data.data.numpy()[i],(28,28)),cmap='gray')
