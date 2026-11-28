@@ -19,3 +19,4 @@ N_TEST_IMG=5
 
 save_dir=Path(__file__).resolve().parent/'MNIST'
 
+class AutoEncoder(nn.Module):
