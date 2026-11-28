@@ -110,3 +110,4 @@ if __name__=='__main__':
     X,Y,Z=encoded_data[:,0].detach().numpy(),encoded_data[:,1].detach().numpy(),encoded_data.data[:,2].detach().numpy()
     values=train_data.targets[:200].numpy()
     for x,y,z,s in zip(X,Y,Z,values):
+        c=cm.rainbow(int(255*s/9));ax.text(x,y,z,s,backgroundcolor=c)
