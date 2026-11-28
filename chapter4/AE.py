@@ -44,3 +44,4 @@ class AutoEncoder(nn.Module):
                 nn.Linear(64,128),
                 nn.Tanh(),
                 nn.Linear(128,28*28),
+                nn.Sigmoid(),
