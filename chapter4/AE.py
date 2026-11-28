@@ -71,3 +71,4 @@ if __name__=='__main__':
 
 
     view_data=train_data.data[:N_TEST_IMG].view(-1,28*28).type(torch.FloatTensor)/255.
+    for i in range(N_TEST_IMG):
