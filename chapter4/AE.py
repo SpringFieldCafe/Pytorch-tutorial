@@ -99,3 +99,4 @@ if __name__=='__main__':
                     a[1][i].set_xticks(());a[1][i].set_yticks(())
                 plt.draw();plt.pause(0.05)
 
+    plt.ioff()
