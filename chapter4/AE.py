@@ -64,3 +64,4 @@ if __name__=='__main__':
     print(autoencoder)
 
     optimizer=torch.optim.Adam(autoencoder.parameters(),lr=LR)
+    loss_func=nn.MSELoss()
