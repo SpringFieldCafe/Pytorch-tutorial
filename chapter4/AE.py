@@ -89,3 +89,4 @@ if __name__=='__main__':
 
 
 
+            if step % 100==0:
