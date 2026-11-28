@@ -48,3 +48,4 @@ class AutoEncoder(nn.Module):
             )
 
         def forward(self,x):
+            encoded=self.encoder(x)
