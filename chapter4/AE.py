@@ -57,3 +57,4 @@ if __name__=='__main__':
     train_loader=torch.utils.data.DataLoader(shuffle=True,num_workers=2,dataset=train_data,batch_size=BATCH_SIZE,)
 
     #无监督 unsuperior
+    # test_data=dsets.MNIST(root=save_dir,train=False,transform=torchvision.transforms.ToTensor(),download=DOWNLOAD_MNIST,)
