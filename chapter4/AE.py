@@ -66,3 +66,4 @@ if __name__=='__main__':
     optimizer=torch.optim.Adam(autoencoder.parameters(),lr=LR)
     loss_func=nn.MSELoss()
 
+    f,a=plt.subplots(2,N_TEST_IMG,figsize=(5,2))
