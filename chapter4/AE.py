@@ -63,3 +63,4 @@ if __name__=='__main__':
     autoencoder=AutoEncoder()
     print(autoencoder)
 
+    optimizer=torch.optim.Adam(autoencoder.parameters(),lr=LR)
