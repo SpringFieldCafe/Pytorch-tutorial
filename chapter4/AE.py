@@ -97,3 +97,4 @@ if __name__=='__main__':
                     a[1][i].clear()
                     a[1][i].imshow(np.reshape(decoded_data.data.numpy()[i],(28,28)),cmap='gray')
                     a[1][i].set_xticks(());a[1][i].set_yticks(())
+                plt.draw();plt.pause(0.05)
