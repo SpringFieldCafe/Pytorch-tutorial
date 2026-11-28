@@ -47,3 +47,4 @@ class AutoEncoder(nn.Module):
                 nn.Sigmoid(),
             )
 
+        def forward(self,x):
