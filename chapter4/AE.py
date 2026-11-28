@@ -55,3 +55,4 @@ class AutoEncoder(nn.Module):
 if __name__=='__main__':
     train_data=dsets.MNIST(train=True,root=save_dir,transform=torchvision.transforms.ToTensor(),download=DOWNLOAD_MNIST,)
     train_loader=torch.utils.data.DataLoader(shuffle=True,num_workers=2,dataset=train_data,batch_size=BATCH_SIZE,)
+
