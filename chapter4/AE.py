@@ -75,3 +75,4 @@ if __name__=='__main__':
         a[0][i].imshow(np.reshape(view_data.data.numpy()[i],(28,28)),cmap='gray');a[0][i].set_yticks(())
 
     for epoch in range(EPOCH):
+        for step,(x,_) in enumerate(train_loader):
