@@ -36,3 +36,4 @@ class AutoEncoder(nn.Module):
             )
             self.decoder=nn.Sequential(
                 nn.Linear(3,12),
+                nn.Tanh(),
