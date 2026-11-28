@@ -50,3 +50,4 @@ class AutoEncoder(nn.Module):
         def forward(self,x):
             encoded=self.encoder(x)
             decoded=self.decoder(encoded)
+            return encoded,decoded
