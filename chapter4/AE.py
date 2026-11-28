@@ -102,3 +102,4 @@ if __name__=='__main__':
     plt.ioff()
     plt.show()
 
+    view_data=train_data.data[:200].view(-1,28*28).type(torch.FloatTensor)/255.
