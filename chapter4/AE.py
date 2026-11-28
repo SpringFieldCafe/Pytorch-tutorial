@@ -80,3 +80,4 @@ if __name__=='__main__':
             y=x.view(-1,28*28)
 
             label=y
+
