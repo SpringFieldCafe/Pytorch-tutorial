@@ -74,3 +74,4 @@ if __name__=='__main__':
     for i in range(N_TEST_IMG):
         a[0][i].imshow(np.reshape(view_data.data.numpy()[i],(28,28)),cmap='gray');a[0][i].set_yticks(())
 
+    for epoch in range(EPOCH):
