@@ -108,3 +108,4 @@ if __name__=='__main__':
     
     fig=plt.figure(2);ax=Axes3D(fig);ax=fig.add_axes(ax)
     X,Y,Z=encoded_data[:,0].detach().numpy(),encoded_data[:,1].detach().numpy(),encoded_data.data[:,2].detach().numpy()
+    values=train_data.targets[:200].numpy()
