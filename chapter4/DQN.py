@@ -103,3 +103,4 @@ if __name__=="__main__":
             r2=(env.theta_threshold_radians-abs(theta))/env.theta_threshold_radians-0.5
             r=r1+r2
 
+            dqn.store_transition(s,a,r,s_)
