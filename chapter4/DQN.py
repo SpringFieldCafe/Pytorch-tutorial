@@ -39,3 +39,4 @@ class Net(nn.Module):
 
 
 class DQN(object):
+    def __init__(self):
