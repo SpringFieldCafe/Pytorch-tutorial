@@ -110,3 +110,4 @@ if __name__=="__main__":
             if dqn.memory_counter>MEMORY_CAPACITY:
                 dqn.learn()
                 if done:
+                    print('Ep:',i,'    | Ep-r',round(ep_r,2))
