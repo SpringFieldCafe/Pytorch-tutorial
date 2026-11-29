@@ -59,3 +59,4 @@ class DQN(object):
         return action
 
     def store_transition(self,s,a,r,s_):
+        transition=np.hstack((s,[a,r],s_))
