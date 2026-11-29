@@ -95,3 +95,4 @@ if __name__=="__main__":
             env.render()
             a=dqn.choose_action(s)
 
+            s_,_,terminated,truncated,info=env.step(a)
