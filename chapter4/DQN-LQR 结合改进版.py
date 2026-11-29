@@ -106,3 +106,4 @@ def cal_rewardI(
 
 if __name__=="__main__":
     dqn=DQN()
+    for i in range(400):
