@@ -22,3 +22,4 @@ class Net(nn.Module):
         # self.fc1.weight.data.normal(0,0.1)
         # self.out=nn.Linear(10,N_ACTIONS)
         # self.out.weight.data.normal(0,0.1)
+        self.layers=nn.Sequential(
