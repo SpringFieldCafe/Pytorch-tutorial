@@ -23,3 +23,4 @@ class Net(nn.Module):
         # self.out=nn.Linear(10,N_ACTIONS)
         # self.out.weight.data.normal(0,0.1)
         self.layers=nn.Sequential(
+            nn.Linear(N_STATES,10),
