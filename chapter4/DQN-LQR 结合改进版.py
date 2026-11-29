@@ -25,3 +25,4 @@ class Net(nn.Module):
         self.layers=nn.Sequential(
             nn.Linear(N_STATES,10),
             nn.ReLU(),
+            nn.Linear(10,N_ACTIONS,),
