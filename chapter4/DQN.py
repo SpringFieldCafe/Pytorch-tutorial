@@ -90,3 +90,4 @@ if __name__=="__main__":
     dqn=DQN()
     for i in range(400):
         s,_=env.reset()
+        ep_r=0
