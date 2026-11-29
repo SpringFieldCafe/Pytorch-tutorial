@@ -81,3 +81,4 @@ class DQN(object):
         q_target=b_r+GAMMA*q_next.max(1)[0]
 
         loss=self.loss_func(q_eval,q_target)
+        self.optimizer.zero_grad()
