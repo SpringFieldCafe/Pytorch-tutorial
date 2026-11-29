@@ -131,3 +131,4 @@ if __name__=="__main__":
                 dqn.learn()
                 if done:
                     print('Ep:',i,'    | Ep-r',round(ep_r,4))
+
