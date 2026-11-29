@@ -88,3 +88,4 @@ class DQN(object):
 
 def cal_rewardI(
     next_state,
+    x_threshold,
