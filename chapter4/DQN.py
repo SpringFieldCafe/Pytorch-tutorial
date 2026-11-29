@@ -98,3 +98,4 @@ if __name__=="__main__":
             s_,_,terminated,truncated,info=env.step(a)
             done=terminated or truncated
 
+            x,x_dot,theta,theta_dot=s_
