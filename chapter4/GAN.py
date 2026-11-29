@@ -4,3 +4,4 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 torch.manual_seed(20261129)
+np.random.seed(20261129)
