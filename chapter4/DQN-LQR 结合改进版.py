@@ -62,3 +62,4 @@ class DQN(object):
         transition=np.hstack((s,[a,r],s_))
         index=self.memory_counter  % MEMORY_CAPACITY
         self.memory[index,:]=transition
+        self.memory_counter+=1
