@@ -49,3 +49,4 @@ class DQN(object):
         self.loss_func=nn.MSELoss()
 
     def choose_action(self,x):
+        x=torch.unsqueeze(torch.FloatTensor(x),0)
