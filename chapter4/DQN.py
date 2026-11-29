@@ -55,3 +55,4 @@ class DQN(object):
             action=torch.max(action_value,1)[1].data.numpy()[0]
         else:
             action=np.random.randint(0,N_ACTIONS)
+
