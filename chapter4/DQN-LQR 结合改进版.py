@@ -126,3 +126,4 @@ if __name__=="__main__":
             dqn.store_transition(s,a,r,s_)
 
             ep_r+=r
+
