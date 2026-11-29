@@ -76,3 +76,4 @@ class DQN(object):
         b_r=torch.FloatTensor(b_memory[:,N_STATES+1])
         b_s_=torch.FloatTensor(b_memory[:,-N_STATES:])
 
+        q_eval=self.eval_net(b_s).gather(1,b_a).squeeze(1)
