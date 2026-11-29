@@ -13,3 +13,4 @@ MEMORY_CAPACITY=2000
 env=gym.make('CartPole-v0',render_mode='human')
 env=env.unwrapped
 N_ACTIONS=env.action_space.n
+N_STATES=env.observation_space.shape[0]
