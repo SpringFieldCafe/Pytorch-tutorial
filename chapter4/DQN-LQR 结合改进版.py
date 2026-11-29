@@ -67,3 +67,4 @@ class DQN(object):
     def learn(self):
         if self.learn_step_counter % TARGET_REPLACE_ITER==0:
             self.target_net.load_state_dict(self.eval_net.state_dict())
+        self.learn_step_counter+=1
