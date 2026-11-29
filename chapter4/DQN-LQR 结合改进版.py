@@ -118,3 +118,4 @@ if __name__=="__main__":
 
             r=cal_rewardI(
                 next_state=s_,
+                x_threshold=env.x_threshold,
