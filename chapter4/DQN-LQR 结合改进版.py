@@ -100,3 +100,4 @@ def cal_rewardI(
 
     velocity_cost=0.05*(x_dot/velocity_scale)**2
     angular_velocity_cost=0.05*pow((theta_dot/angular_velocity_scale),2)
+
