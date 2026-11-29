@@ -48,3 +48,4 @@ class DQN(object):
         self.optimizer=torch.optim.Adam(self.eval_net.parameters(),lr=LR)
         self.loss_func=nn.MSELoss()
 
+    def choose_action(self,x):
