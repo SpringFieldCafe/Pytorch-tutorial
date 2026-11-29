@@ -64,3 +64,4 @@ class DQN(object):
         self.memory[index,:]=transition
         self.memory_counter+=1
 
+    def learn(self):
