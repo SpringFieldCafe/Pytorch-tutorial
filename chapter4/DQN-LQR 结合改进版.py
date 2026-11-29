@@ -71,3 +71,4 @@ class DQN(object):
 
         sample_index=np.random.choice(MEMORY_CAPACITY,BATCH_SIZE)
         b_memory=self.memory[sample_index,:]
+        b_s=torch.FloatTensor(b_memory[:,:N_STATES])
