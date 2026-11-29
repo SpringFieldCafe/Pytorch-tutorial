@@ -95,3 +95,4 @@ def cal_rewardI(
 ):    #LQR思想
     x,x_dot,theta,theta_dot=next_state
 
+    position_cost=(x/x_threshold)**2
