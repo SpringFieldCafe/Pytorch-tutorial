@@ -96,3 +96,4 @@ def cal_rewardI(
     x,x_dot,theta,theta_dot=next_state
 
     position_cost=(x/x_threshold)**2
+    angle_cost=(theta/theta_threshold)**2
