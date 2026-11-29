@@ -11,3 +11,4 @@ GAMMA=0.9
 TARGET_REPLACE_ITER=100
 MEMORY_CAPACITY=2000
 env=gym.make('CartPole-v0',render_mode='human')
+env=env.unwrapped
