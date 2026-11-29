@@ -58,3 +58,4 @@ class DQN(object):
 
         return action
 
+    def store_transition(self,s,a,r,s_):
