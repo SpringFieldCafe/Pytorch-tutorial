@@ -128,3 +128,4 @@ if __name__=="__main__":
             ep_r+=r
 
             if dqn.memory_counter>MEMORY_CAPACITY:
+                dqn.learn()
