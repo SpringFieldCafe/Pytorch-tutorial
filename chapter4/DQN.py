@@ -50,3 +50,4 @@ class DQN(object):
 
     def choose_action(self,x):
         x=torch.as_tensor(x,dtype=torch.float32).unsqueeze(0)
+        if np.random.uniform()<EPSILON:
