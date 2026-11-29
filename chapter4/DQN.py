@@ -99,3 +99,4 @@ if __name__=="__main__":
             done=terminated or truncated
 
             x,x_dot,theta,theta_dot=s_
+            r1=(env.x_threshold-abs(x))/env.x_threshold-0.8
