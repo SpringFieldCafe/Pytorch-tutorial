@@ -65,3 +65,4 @@ class DQN(object):
         self.memory_counter+=1
 
     def learn(self):
+        if self.learn_step_counter % TARGET_REPLACE_ITER==0:
