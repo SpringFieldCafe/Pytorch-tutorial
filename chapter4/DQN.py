@@ -80,3 +80,4 @@ class DQN(object):
         q_next=self.target_net(b_s_).detach()
         q_target=b_r+GAMMA*q_next.max(1)[0]
 
+        loss=self.loss_func(q_eval,q_target)
