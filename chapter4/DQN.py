@@ -92,3 +92,4 @@ if __name__=="__main__":
         s,_=env.reset()
         ep_r=0
         while True:
+            env.render()
