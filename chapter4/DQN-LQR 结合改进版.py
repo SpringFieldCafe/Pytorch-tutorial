@@ -93,3 +93,4 @@ def cal_rewardI(
     velocity_scale=1.0,
     angular_velocity_scale=1.0        
 ):    #LQR思想
+    x,x_dot,theta,theta_dot=next_state
