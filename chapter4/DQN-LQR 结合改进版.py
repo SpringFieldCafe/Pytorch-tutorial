@@ -79,3 +79,4 @@ class DQN(object):
         q_eval=self.eval_net(b_s).gather(1,b_a).squeeze(1)
         q_next=self.target_net(b_s_).detach()
         q_target=b_r+GAMMA*q_next.max(1)[0]
+
