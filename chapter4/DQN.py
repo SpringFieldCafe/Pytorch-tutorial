@@ -63,3 +63,4 @@ class DQN(object):
         index=self.memory_counter  % MEMORY_CAPACITY
         self.memory[index,:]=transition
         self.memory_counter+=1
+
