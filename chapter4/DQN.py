@@ -40,3 +40,4 @@ class Net(nn.Module):
 
 class DQN(object):
     def __init__(self):
+        self.eval_net,self.target_net=Net(),Net()
