@@ -86,3 +86,4 @@ class DQN(object):
         self.optimizer.step()
 
 
+def cal_rewardI(
