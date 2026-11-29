@@ -88,3 +88,4 @@ class DQN(object):
 
 if __name__=="__main__":
     dqn=DQN()
+    for i in range(400):
