@@ -19,3 +19,4 @@ class Net(nn.Module):
     def __init__(self,):
         super(Net,self,).__init__()
         # self.fc1=nn.Linear(N_STATES,10)
+        # self.fc1.weight.data.normal(0,0.1)
