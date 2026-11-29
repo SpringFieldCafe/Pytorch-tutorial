@@ -12,3 +12,4 @@ TARGET_REPLACE_ITER=100
 MEMORY_CAPACITY=2000
 env=gym.make('CartPole-v1',render_mode='human')
 env=env.unwrapped
+N_ACTIONS=env.action_space.n
