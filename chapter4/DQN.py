@@ -104,3 +104,4 @@ if __name__=="__main__":
             r=r1+r2
 
             dqn.store_transition(s,a,r,s_)
+
