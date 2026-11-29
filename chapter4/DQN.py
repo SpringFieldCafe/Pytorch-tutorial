@@ -38,3 +38,4 @@ class Net(nn.Module):
         return self.layers(x)
 
 
+class DQN(object):
