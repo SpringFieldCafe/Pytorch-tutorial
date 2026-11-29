@@ -123,3 +123,4 @@ if __name__=="__main__":
             )
 
             
+            dqn.store_transition(s,a,r,s_)
