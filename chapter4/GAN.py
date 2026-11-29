@@ -9,3 +9,4 @@ np.random.seed(20261129)
 BATCH_SIZE=64
 LR_G=0.001
 LR_D=0.001
+N_IDEAS=5
