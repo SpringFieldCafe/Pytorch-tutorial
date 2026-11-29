@@ -82,3 +82,4 @@ class DQN(object):
 
         loss=self.loss_func(q_eval,q_target)
         self.optimizer.zero_grad()
+        loss.backward()
