@@ -90,3 +90,4 @@ def cal_rewardI(
     next_state,
     x_threshold,
     theta_threshold,
+    velocity_scale=1.0,
