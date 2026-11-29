@@ -14,3 +14,4 @@ env=gym.make('CartPole-v1',render_mode='human')
 env=env.unwrapped
 N_ACTIONS=env.action_space.n
 N_STATES=env.observation_space.shape[0]
+
