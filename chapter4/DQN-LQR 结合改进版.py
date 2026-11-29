@@ -70,3 +70,4 @@ class DQN(object):
         self.learn_step_counter+=1
 
         sample_index=np.random.choice(MEMORY_CAPACITY,BATCH_SIZE)
+        b_memory=self.memory[sample_index,:]
