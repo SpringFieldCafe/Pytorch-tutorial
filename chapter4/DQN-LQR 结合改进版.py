@@ -16,3 +16,4 @@ N_ACTIONS=env.action_space.n
 N_STATES=env.observation_space.shape[0]
 
 class Net(nn.Module):
+    def __init__(self,):
