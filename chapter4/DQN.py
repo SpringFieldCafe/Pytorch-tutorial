@@ -43,3 +43,4 @@ class DQN(object):
         self.eval_net,self.target_net=Net(),Net()
 
         self.learn_step_counter=0
+        self.memory_counter=0
