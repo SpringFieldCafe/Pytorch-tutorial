@@ -102,3 +102,4 @@ if __name__=="__main__":
             r1=(env.x_threshold-abs(x))/env.x_threshold-0.8
             r2=(env.theta_threshold_radians-abs(theta))/env.theta_threshold_radians-0.5
             r=r1+r2
+
