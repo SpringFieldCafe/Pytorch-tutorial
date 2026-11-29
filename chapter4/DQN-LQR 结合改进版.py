@@ -92,3 +92,4 @@ def cal_rewardI(
     theta_threshold,
     velocity_scale=1.0,
     angular_velocity_scale=1.0        
+):    #LQR思想
