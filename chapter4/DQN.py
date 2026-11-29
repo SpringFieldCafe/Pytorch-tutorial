@@ -86,3 +86,4 @@ class DQN(object):
         self.optimizer.step()
 
 
+if __name__=="__main__":
