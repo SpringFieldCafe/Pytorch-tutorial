@@ -31,3 +31,4 @@ class Net(nn.Module):
         nn.init.normal_(self.layers[2].weight,mean=0.0,std=0.1)
 
     def forward(self,x):
+        # x=self.fc1(x)
