@@ -7,3 +7,4 @@ import torch.nn.functional as F
 BATCH_SIZE=32
 LR=0.01
 EPSILON=0.9
+GAMMA=0.9
