@@ -28,3 +28,4 @@ class Net(nn.Module):
             nn.Linear(10,N_ACTIONS,),
         )
         nn.init.normal_(self.layers[0].weight,mean=0.0,std=0.1)
+        nn.init.normal_(self.layers[2].weight,mean=0.0,std=0.1)
