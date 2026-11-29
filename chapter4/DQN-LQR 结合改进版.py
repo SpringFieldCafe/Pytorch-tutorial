@@ -135,3 +135,4 @@ if __name__=="__main__":
             if done:
                 break
 
+            s=s_
