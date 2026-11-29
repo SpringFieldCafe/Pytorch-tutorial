@@ -11,3 +11,4 @@ LR_G=0.001
 LR_D=0.001
 N_IDEAS=5
 ART_COMPONETS=20
+PAINT_POINTS=np.vstack([np.linspace(-1,1,ART_COMPONETS) for _ in range(BATCH_SIZE)])
