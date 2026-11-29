@@ -44,3 +44,4 @@ class DQN(object):
 
         self.learn_step_counter=0
         self.memory_counter=0
+        self.memory=np.zeros((MEMORY_CAPACITY,N_STATES*2+2))
