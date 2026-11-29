@@ -94,3 +94,4 @@ if __name__=="__main__":
         while True:
             env.render()
             a=dqn.choose_action(s)
+
