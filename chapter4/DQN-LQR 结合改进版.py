@@ -57,3 +57,4 @@ class DQN(object):
             action=np.random.randint(0,N_ACTIONS)
 
         return action
+
