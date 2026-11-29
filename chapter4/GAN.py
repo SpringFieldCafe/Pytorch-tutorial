@@ -15,3 +15,4 @@ PAINT_POINTS=np.vstack([np.linspace(-1,1,ART_COMPONETS) for _ in range(BATCH_SIZ
 
 plt.plot(PAINT_POINTS[0],2*np.power(PAINT_POINTS[0],2)+1,c='#3BBBF4',lw=3,label="upper bounder")
 plt.plot(PAINT_POINTS[0],1*np.power(PAINT_POINTS[0],2)+0,c='#FFF123',lw=3,label='lower bounder')
+plt.legend(loc='upper right')
